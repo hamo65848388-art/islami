@@ -1,0 +1,63 @@
+name: islami
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  audioplayers: ^6.1.0
+  carousel_slider: ^5.1.2
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.4.8
+  flutter_svg: ^2.5.0
+  http: ^1.2.2
+  introduction_screen: ^5.0.1
+  material_ui: ^1.11.1
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/Hadeeth/
+    - assets/images/
+    - assets/Suras/
+    - assets/
+    - assets/Fonts/Amiri_Quran/
+    - assets/Fonts/
+
+  fonts:
+    - family: Janna
+      fonts:
+        - asset: assets/Fonts/Janna_LT_Bold.ttf
+    - family: Kamali
+      fonts:
+        - asset: assets/Fonts/KamaliRegular-pg81r.ttf
+        - asset: assets/Fonts/KamaliRegular-xR725.otf
+    - family: Amiri
+      fonts:
+        - asset: assets/Fonts/Amiri_Quran/AmiriQuran-Regular.ttf
+
+flutter_native_splash:
+  android: true
+  ios: true
+  color: "#202020"
+  image: "assets/PNG_Images/logo_splash_screen_above_12.png"
+  branding: "assets/PNG_Images/branding_splash_screen_12.png"
+  fullscreen: true
+
+  android_12:
+    color: "#202020"
+    image: "assets/PNG_Images/logo_splash_screen_above_12.png"
+    icon_background_color: "#202020"
+    branding: "assets/PNG_Images/branding_splash_screen_12.png"
